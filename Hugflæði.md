@@ -1,3 +1,6 @@
 ## Hugflæði (Brainstorm)
-Hér skráið þið allar hugmyndir um verkefni sem þið fáið, munið að engin hugmynd er vitlaus.  
-Þegar þið eruð komin með 10 eða fleiri hugmyndir skulið þið velja þá sem ykkur líst best á. 
+kappakstursbíll með myndavél til að sýna manni hvernig hlutir eru fyrir róbotinn (kannski með takka til að komast til baka)
+
+spycar eins litill bíll og hægt er að gera sem notfærir sér myndavélina fyrir stjórnandann til að fylgjast með, getur elt manneskju og (kannski takki sem sendir hana heim)
+
+fjórfætla vélmenni sem labbar um a 4 fótum annaðhvort litlir fætur og labba venjulega eða hafa fætur sem er hægt að hækka og lækka, til að komast yfir hindranir
