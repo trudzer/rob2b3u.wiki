@@ -1,0 +1,1 @@
+![](https://github.com/trudzer/rob2b3u/blob/master/skyrsla/img/timechart.jpg)
