@@ -28,3 +28,5 @@ haldið var áfram með samsetningu
 vélmenni klárað og myndavél sett á
 02/04/2019
 vír fyrir myndavél samsettur og forritun byrjuð
+30/04/2019
+test build 1 klárað og byrjað var að prófa vélmennið
