@@ -1,0 +1,1 @@
+![](https://github.com/trudzer/rob2b3u/blob/master/skil/robotics2flowchart%20(1).png)
