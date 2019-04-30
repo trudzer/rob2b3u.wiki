@@ -1,0 +1,1 @@
+byrjað var á að athuga hvort vélmennið gat keyrt áfram og til baka. Eftir að það var prófað, var athugað hvort hann gat beygt almennilega. Virkni fjærstýringa voru í lagi og myndavélin broadcast-aði mynd yfir á 192.168.1.1 fyrir þann sem var tengdur við heilann. Öll virkni virkuðu í endann eins og þau áttu að virka
