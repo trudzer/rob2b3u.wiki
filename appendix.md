@@ -1,5 +1,5 @@
 myndband
-https://youtu.be/y7cQi2Djj3I
+https://www.youtube.com/watch?v=y7cQi2Djj3I
 
 kóði
 ```cpp
