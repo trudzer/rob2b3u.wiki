@@ -30,3 +30,6 @@ vélmenni klárað og myndavél sett á
 vír fyrir myndavél samsettur og forritun byrjuð
 30/04/2019
 test build 1 klárað og byrjað var að prófa vélmennið
+3/5/2019
+klárað voru öll test, teknar voru myndir, myndbönd sett upp kóðann inn á github, öll verkefni kláruð og tekið vélmennið
+í sundur
